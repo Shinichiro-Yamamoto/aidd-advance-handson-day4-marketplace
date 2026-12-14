@@ -1,0 +1,12 @@
+{
+  "name": "aidd-instructor",
+  "description": "AI駆動開発実践編 第4回 ハンズオン②で使う、講師の置き場所",
+  "owner": { "name": "研修講師" },
+  "plugins": [
+    {
+      "name": "aidd-ops",
+      "source": "./plugins/aidd-ops",
+      "description": "障害対応のスキル（講師が配るもの）"
+    }
+  ]
+}
