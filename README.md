@@ -17,5 +17,6 @@ Plugins タブで `aidd-ops` を Install すると、`/aidd-ops:escalate` が使
 | 版 | 入っているスキル |
 |---|---|
 | 1.0.0 | `/aidd-ops:escalate`（保留の票を課題管理表に起票する） |
+| 1.0.1 | 1.0.0 に `/aidd-ops:issue-status`（障害票の状態を一覧にする。読むだけ）を足した |
 
 どちらのスキルも、研修の配布リポジトリ（`aidd-cp4`）の中で使う前提です。
